@@ -52,8 +52,6 @@ openclaw plugins list
 └── tsconfig.json         # TypeScript 配置
 ```
 
-## 简历参考
-
 > **OpenClaw AI Agent 金融工具插件** | TypeScript, OpenClaw Plugin SDK
 > - 为开源多渠道 AI 网关 OpenClaw 开发 Agent 工具插件，实现 LLM Function Calling 机制
 > - 集成 CoinGecko 与 open.er-api 等免费公开 API，为 AI Agent 提供实时金融数据查询能力
