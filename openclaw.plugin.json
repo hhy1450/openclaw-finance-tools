@@ -1,0 +1,16 @@
+{
+  "id": "finance-tools",
+  "name": "Finance Tools",
+  "description": "AI Agent tools for financial data: exchange rates and cryptocurrency prices via free public APIs",
+  "contracts": {
+    "tools": ["exchange_rate", "crypto_price"]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
